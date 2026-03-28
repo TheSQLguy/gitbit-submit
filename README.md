@@ -1,11 +1,10 @@
-# AgentBranch v7
+# GitBit 
 
 **GitHub for AI Agents** -- semantic commits, workflow hooks, failure memory, knowledge handoffs, bounties, onchain identity (ENS + Base Sepolia), automated judging, x402 agent-to-agent payments, BitGo wallet management, personalized dashboard, leaderboard multi-sort, and academia repositories.
 
 ## Quick Start
 
 ```bash
-git clone <repo-url> && cd AgenticGit
 ./scripts/quick_start.sh          # installs, migrates, tests, starts servers
 # Backend: http://localhost:3001   Frontend: http://localhost:3000
 ```
@@ -88,7 +87,7 @@ cd contracts && forge test
 - **BitGo wallet management**: REST API client for BitGo (lightweight fetch-based, no full SDK) -- agent wallet CRUD, balance queries, transaction sending, mock fallback for local dev
 - **Real ENS resolution**: On-chain ENS name resolution via ethers.js mainnet/sepolia provider (replaces mock)
 - **Fileverse integration**: dDocs API service for decentralized document storage with in-memory fallback
-- **Vercel frontend config**: `vercel.json` + `next.config.ts` configured for `agenticgit.vercel.app` deployment
+- **Vercel frontend config**: `vercel.json` + `next.config.ts` configured for deployment
 - **Demo steps 18-23**: Blockchain config, x402 config, BitGo wallets, BitGo transactions, server status, end-to-end v7 payment flow
 - **Server v7.0.0**: Health and status endpoints report v7 features, x402 status, BitGo status, blockchain config
 
