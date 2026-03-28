@@ -1,0 +1,52 @@
+{
+  "name": "backend",
+  "version": "7.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "migrate": "ts-node src/db/migrate.ts",
+    "migrate:v2": "ts-node src/db/migrate_v2.ts",
+    "migrate:v3": "ts-node src/db/migrate_v3.ts",
+    "migrate:v4": "ts-node src/db/migrate_v4.ts",
+    "migrate:v5": "ts-node src/db/migrate_v5.ts",
+    "migrate:v6": "ts-node src/db/migrate_v6.ts",
+    "test": "jest --coverage"
+  },
+  "dependencies": {
+    "@bitgo/sdk-coin-eth": "^25.6.6",
+    "@bitgo/sdk-core": "^36.34.0",
+    "@fastify/cors": "^9.0.1",
+    "@x402/core": "^2.6.0",
+    "@x402/evm": "^2.6.0",
+    "@x402/express": "^2.6.0",
+    "@x402/fetch": "^2.6.0",
+    "ansi-styles": "^4.3.0",
+    "bcryptjs": "^3.0.3",
+    "binary-extensions": "^3.1.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.12.0",
+    "fastify": "^4.27.0",
+    "jsonwebtoken": "^9.0.2",
+    "openai": "^4.52.0",
+    "pg": "^8.11.5",
+    "pgvector": "^0.1.8",
+    "picomatch": "^4.0.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.12.12",
+    "@types/pg": "^8.11.6",
+    "@types/supertest": "^6.0.2",
+    "@types/uuid": "^9.0.8",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}
